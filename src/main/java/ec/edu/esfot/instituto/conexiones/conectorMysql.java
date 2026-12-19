@@ -9,7 +9,7 @@ public class conectorMysql {
     private static final String URL = "jdbc:mysql://localhost:3306/instituto";
 
     private static final String USUARIO = "root";
-    private static final String PASSWORD = "1234";
+    private static final String PASSWORD = "Tu_Contraseña";
 
     public static Connection conectar() throws SQLException {
 
