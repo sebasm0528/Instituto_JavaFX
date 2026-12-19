@@ -4,7 +4,7 @@
 
 ## Descripción
 
-Aplicación de escritorio del Instituto hecha con JavaFX. Permite iniciar sesión, consultar información académica y registrar calificaciones usando JDBC y MySQL. Es la evolución del sistema Instituto de consola: ya no usa Scanner ni menús de texto.
+Sistema académico con interfaz gráfica hecha con JavaFX. Permite iniciar sesión, consultar información académica y registrar calificaciones usando JDBC y MySQL. 
 
 - **ESTUDIANTE:** consulta solamente sus notas y cierra sesión.
 - **PROFESOR:** consulta estudiantes, asignaturas y todas las notas, registra notas y cierra sesión.
@@ -57,7 +57,7 @@ Hay una sola nota por estudiante y asignatura (UNIQUE). Datos: 8 estudiantes, 6 
 
 1. Abrir phpMyAdmin → pestaña **SQL**.
 2. Ejecutar `sql/instituto.sql` una sola vez (crea la base `instituto`, las tablas y los datos).
-3. Revisar `conexiones/conectorMysql.java` y ajustar `URL`, `USUARIO` y `PASSWORD` a su MySQL local (el valor del repositorio es solo un ejemplo).
+3. Revisar `conexiones/conectorMysql.java` y ajustar `URL`, `USUARIO` y `PASSWORD` a MySQL local.
 
 ## Ejecución
 
