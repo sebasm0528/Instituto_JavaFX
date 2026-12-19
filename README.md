@@ -81,7 +81,15 @@ Hay una sola nota por estudiante y asignatura (UNIQUE). Datos: 8 estudiantes, 6 
 
 ## Capturas
 
-Guardar en la carpeta `capturas/`: login, menú estudiante, menú profesor, estudiantes, asignaturas, registrar nota, consulta de notas.
+<img width="515" height="615" alt="login" src="https://github.com/user-attachments/assets/9a9b49cc-9acc-4bc6-8630-35d41da8f7ae" />
+<img width="637" height="555" alt="menu_estudiante" src="https://github.com/user-attachments/assets/fd0749d5-09aa-46d9-822f-c0f8fac4d43d" />
+<img width="1017" height="687" alt="mis_calificaciones" src="https://github.com/user-attachments/assets/66b65c2a-c559-4c02-a423-6ddb64051af1" />
+<img width="637" height="615" alt="menu_profesor" src="https://github.com/user-attachments/assets/444c16f2-6b22-4813-9fb3-ccd19e7dee63" />
+<img width="1022" height="687" alt="estudiantes" src="https://github.com/user-attachments/assets/350b2fd1-d79a-4e98-b593-ba96df96d715" />
+<img width="1022" height="685" alt="asignaturas" src="https://github.com/user-attachments/assets/9df75a58-f64f-42e5-8874-f08e7556df8a" />
+<img width="577" height="657" alt="registrar_calificacion" src="https://github.com/user-attachments/assets/25542b10-d9ab-4732-8b7f-146bc2ce6c9a" />
+<img width="1017" height="685" alt="calificaciones" src="https://github.com/user-attachments/assets/73077b5e-68e2-459c-acf2-864f9db4aa7d" />
+
 
 ## Pruebas
 
