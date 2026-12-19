@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.instituto.controladores.MenuProfesorController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="500"
+      prefHeight="450"
+      style="-fx-padding: 30;">
+
+    <Label text="Menú del profesor"
+           style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="lblBienvenida"
+           style="-fx-font-size: 16px;"/>
+
+    <Label fx:id="lblPerfil"/>
+
+    <Button text="Estudiantes"
+            onAction="#abrirEstudiantes"
+            prefWidth="200"/>
+
+    <Button text="Asignaturas"
+            onAction="#abrirAsignaturas"
+            prefWidth="200"/>
+
+    <Button text="Registrar calificación"
+            onAction="#abrirRegistrarNota"
+            prefWidth="200"/>
+
+    <Button text="Consultar calificaciones"
+            onAction="#abrirNotas"
+            prefWidth="200"/>
+
+    <Button text="Cerrar sesión"
+            onAction="#cerrarSesion"
+            prefWidth="200"/>
+
+    <Label fx:id="lblMensaje"
+           style="-fx-text-fill: red;"/>
+
+</VBox>
